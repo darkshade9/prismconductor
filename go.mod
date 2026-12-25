@@ -8,7 +8,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/mozilla-ai/any-llm-go v0.10.0
 	github.com/slack-go/slack v0.36.0
-	github.com/wailsapp/wails/v2 v2.17.2
+	github.com/wailsapp/wails/v2 v2.17.4
 	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/tools v0.54.0
 	modernc.org/sqlite v1.64.0
